@@ -9,7 +9,7 @@ AI HR Interview Assistant is designed to help candidates prepare for HR intervie
 This project combines Natural Language Processing (NLP), Emotion Detection, and AI-driven evaluation to create a realistic interview experience.
 
 
-<img src="" alt="Project Screenshot" width="800"/>
+<img src="HireIQ-Flow-main/static/image/fer_output.png" alt="Project Screenshot" width="800"/>
 ---
 
 ## ✨ Features
